@@ -1,0 +1,22 @@
+body {
+  background-color: rgb(245, 245, 245);
+  color: rgb(0, 0, 0);
+}
+h1 {
+  color: #ff6347;
+}
+
+h2 {
+  color: #4682b4;
+}
+p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}

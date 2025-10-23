@@ -1,0 +1,47 @@
+server:
+  port: 8080
+
+spring:
+  flyway:
+    enabled: false
+  security:
+    oauth2:
+      client:
+        registration:
+          github:
+            client-id: Ov23lisRgA0IngZoeBr4
+            client-secret: 42f554e2c16aef7532be473c10a99d97b9db6dbe
+            scope:
+              - read:user
+              - user:email
+          google:
+            client-id: 66083541559-ef879jeo7r14mk8f870kc9mkti1o70q9.apps.googleusercontent.com
+            client-secret: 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
+            scope:
+              - openid
+              - profile
+              - email
+        provider:
+          github:
+            authorization-uri: https://github.com/login/oauth/authorize
+            token-uri: https://github.com/login/oauth/access_token
+            user-info-uri: https://api.github.com/user
+            user-name-attribute: id
+          google:
+            issuer-uri: https://accounts.google.com
+
+
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/social_login_db
+    username: postgres
+    password: Mustard#kafka
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
